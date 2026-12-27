@@ -1,0 +1,10 @@
+build/
+sources
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.env*
+*.pem
+*.key
+.DS_Store

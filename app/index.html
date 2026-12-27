@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Atelier maillots</title>
+<meta name="claude:search" content="Atelier personnel pour créer des maillots de football, rugby et basket en 3D : logos actuels et rétro, calques, plus de 850 motifs, formes de base, dessin libre, modèles par décennie, cols, brassard, sponsors, flocage, générateur par championnat, photos et vidéos de présentation.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app" id="app">
+ <header class="top">
+  <input id="kname" class="kname" aria-label="Nom de la tenue" autocomplete="off" spellcheck="false">
+  <div class="topacts">
+   <button class="ib" id="undo" aria-label="Annuler"><svg viewBox="0 0 24 24"><path d="M9 7 4 12l5 5M4 12h10a6 6 0 0 1 0 12h-1" transform="translate(0 -3)"/></svg></button>
+   <button class="ib" id="redo" aria-label="Rétablir"><svg viewBox="0 0 24 24"><path d="m15 7 5 5-5 5M20 12H10a6 6 0 0 0 0 12h1" transform="translate(0 -3)"/></svg></button>
+   <button class="tb" id="bKits">Mes tenues</button>
+   <button class="tb" id="bLeague">Championnats</button>
+  </div>
+ </header>
+ <main class="stage" id="stageBox">
+  <canvas id="gl" aria-label="Aperçu 3D de la tenue. Faites glisser pour tourner autour."></canvas>
+  <p class="load" id="load" role="status">Préparation de l’atelier…</p>
+  <div class="hud hudT"><select id="subj" aria-label="Présentation"></select><div class="seg" id="scope" role="group" aria-label="Pièces affichées"></div></div>
+  <div class="hud hudB" id="views" role="group" aria-label="Vues"></div>
+ </main>
+ <nav class="rail" id="rail" aria-label="Réglages"></nav>
+ <section class="panel" id="panel" aria-live="off"></section>
+</div>
+<dialog id="dlg" class="dlg"></dialog>
+<div id="toast" class="toast" role="status"></div>
+<input type="file" id="file" hidden>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+f|Ligue 2|france|Saint-Étienne=AS Saint-Étienne;Montpellier;Stade de Reims;Nancy Lorraine;Le Mans FC;Boulogne;Troyes;Red Star FC;Dunkerque;EA Guingamp;Annecy;Stade Lavallois;Grenoble Foot 38;Pau FC;Rodez AF;Amiens SC;Clermont Foot;SC Bastia
+f|National (Ligue 3)|france|Dijon FCO;FC Sochaux-Montbéliard;Stade Malherbe Caen;AC Ajaccio;Quevilly Rouen Métropole;US Orléans;Valenciennes FC;FC Versailles;US Concarneau;Le Puy Foot 43;Villefranche Beaujolais;Aubagne FC;Bourg-en-Bresse Péronnas 01;Paris 13 Atletico;FC Fleury 91;Stade Briochin;FC Rouen;LB Châteauroux
+f|France, clubs historiques|france|Bordeaux;FC Metz;AS Saint-Étienne;CS Sedan Ardennes;FC Gueugnon;AS Cannes;Racing Club de France;Istres FC;Sporting Club Toulon;Stade Briochin;FC Martigues;AS Beauvais Oise;Louhans-Cuiseaux FC;Gazélec Ajaccio;US Créteil;Chamois Niortais;FC Mulhouse;AS Nancy=Nancy Lorraine;Nîmes Olympique;Thonon Évian Grand Genève FC;Luzenac AP;Olympique Alès Cévennes;SAS Épinal;FC Sète 34;RC Calais;US Boulogne=Boulogne;AS Béziers;Vannes Olympique Club;SO Cholet
+f|Championship|england|Birmingham City;Blackburn Rovers;Bristol City;Charlton Athletic;Coventry City;Derby County;Hull City;Ipswich;Leicester;Middlesbrough;Millwall;Norwich City;Oxford United;Portsmouth;Preston North End;Queens Park Rangers;Sheffield United;Sheffield Wednesday;Southampton;Stoke City;Swansea City;Watford;West Bromwich Albion;Wrexham AFC
+f|League One|england|AFC Wimbledon;Barnsley;Blackpool;Bolton Wanderers;Bradford City;Burton Albion;Cardiff City;Doncaster Rovers;Exeter City;Huddersfield Town;Leyton Orient;Lincoln City;Luton Town;Mansfield Town;Northampton Town;Peterborough United;Plymouth Argyle;Port Vale FC;Reading;Rotherham United;Stevenage;Stockport County;Wigan Athletic;Wycombe Wanderers
+f|League Two|england|Accrington Stanley;Barnet;Barrow AFC;Bristol Rovers;Bromley;Cambridge United;Cheltenham Town;Chesterfield;Colchester United;Crawley Town;Crewe Alexandra;Fleetwood Town;Gillingham;Grimsby Town;Harrogate Town;Milton Keynes Dons;Newport County;Notts County;Oldham Athletic;Salford City;Shrewsbury Town;Swindon Town;Tranmere Rovers;Walsall
+f|Segunda División|spain|Albacete;Almería;FC Andorra;Burgos CF;Cádiz CF;Castellón;Ceuta;Córdoba;Cultural Leonesa;Deportivo La Coruña;Eibar;Granada;Huesca;Las Palmas;Leganés;Málaga;Mirandés;Racing Santander;Real Valladolid;Real Zaragoza;Sporting Gijón
+f|Serie B|italy|US Avellino 1912;Bari;AC Carpi;Carrarese Calcio;Catanzaro;Cesena FC;Empoli;Frosinone Calcio;Juve Stabia;Mantova 1911;Modena;AC Monza;Padova;Palermo;Pescara;Reggiana;Sampdoria;Spezia;Suditrol;Venezia;Virtus Entella
+f|2. Bundesliga|germany|*
+f|Brasileirão|brazil|Athletico Paranaense;Atlético Mineiro;Bahia;Botafogo FR;Ceará;Chapecoense;Corinthians;Coritiba;Cruzeiro;Flamengo;Fluminense;Fortaleza;Grêmio;Internacional;Juventude;Mirassol;Palmeiras;RB Bragantino;Santos FC;São Paulo;Sport Recife;Vasco da Gama;Vitória
+f|Brésil, Série B et historiques|brazil|América Mineiro;Avai;Atlético Goianiense;Botafogo SP;Clube de Regatas Brasil;Criciúma;Cuiabá;Figueirense;Goiás;Guarani;Joinville Esporte Clube;Londrina;Náutico;Operário Ferroviário;Paysandu;Ponte Preta;Portuguesa=Associação Portuguesa de Desportos;Clube do Remo;Santa Cruz;Vila Nova;Volta Redonda;Bangu;America Football Club (RJ);São Caetano;Santo André;Juventus da Mooca
+f|Liga Profesional|argentina|Aldosivi;Argeninos Juniors;Atlético Tucumán;Banfield;Barracas Central;Belgrano;Boca Juniors;Central Córdoba;Defensa y Justicia;Deportivo Riestra;Estudiantes de La Plata;Gimnasia LP;Godoy Cruz;CA Huracán;Independiente;Independiente Rivadavia;Instituto Córdoba;Lanús;Newell's Old Boys;Platense;Racing Club;River Plate;Rosario Central;San Lorenzo de Almagro;San Martín San Juan;Sarmiento;Talleres;Tigre;Union;Vélez Sarsfield
+f|Primera División|chile|Audax Italiano;Cobresal;Colo Colo;Coquimbo Unido;Deportes Iquique;La Serena;Deportes Limache;Everton de Viña del Mar;Huachipato;O'Higgins;Palestino;Universidad Católica;Universidad de Chile;Unión Española;Unión La Calera;Ñublense
+f|Primera A|colombia|*
+f|Primera División|uruguay|Boston River;Cerro;Cerro Largo;Danubio;Defensor Sporting;Juventud;Liverpool;Miramar Misiones;Montevideo City Torque;Montevideo Wanderers;Nacional;Peñarol;Plaza Colonia;Progreso;Racing;River Plate
+f|Liga 1|peru|*
+f|Liga Pro|ecuador|*
+f|Primera División|paraguay|*
+f|Primera División|bolivia|*
+f|Primera División|venezuela|*
+f|MLS|usa|Atlanta United;Austin FC;CF Montréal;Charlotte FC;Chicago Fire FC;Colorado Rapids;Columbus Crew;DC United;FC Cincinnati;FC Dallas;Houston Dynamo FC;Inter Miami CF;Los Angeles Football Club;Los Angeles Galaxy;Minnesota United FC;Nashville SC;New England Revolution;New York City Football Club;New York Red Bulls;Orlando City;Philadelphia Union;Portland Timbers;Real Salt Lake;San Diego Football Club;San Jose Earthquakes;Seattle Sounders FC;Sporting Kansas City;St. Louis CITY SC;Toronto FC;Vancouver Whitecaps FC
+f|NWSL|usa|Angel City FC;Bay FC;Boston Legacy FC;Chicago Stars FC;Denver Summit FC;Houston Dash;Kansas City Current;NJNY Gotham FC;North Carolina Courage;Orlando Pride;Portland Thorns FC;Racing Louisville FC;San Diego Wave FC;Seattle Reign FC;Utah Royals FC;Washington Spirit
+f|Liga MX|mexico|Atlas;Atletico de San Luis;CD Guadalajara;Club America;Club Leon;Club Tijuana;Cruz Azul;FC Juarez;Mazatlan FC;Monterrey;Necaxa;Pachuca;Puebla;Queretaro FC;Santos Laguna;Tigres UANL;Toluca;UNAM Pumas
+f|Canadian Premier League|canada|*
+f|Saudi Pro League|saudi-arabia|Al Ahli;Al Ettifaq;Al Fateh;Al Fayha;Al Hazem;Al Hilal;Al Ittihad;Al Khaleej;Al Najma;Al Nassr;Al Okhdood;Al Qadsiah;Al Riyadh;Al Shabab;Al Taawoun;Al-Kholood;Damac;Neom SC
+f|Qatar Stars League|qatar|*
+f|UAE Pro League|uae|*
+f|J1 League|japan|Avispa Fukuoka;Cerezo Osaka;Fagiano Okayama;FC Tokyo;Gamba Osaka;JEF United Chiba;Kashima Antlers;Kashiwa Reysol;Kawasaki Frontale;Kyoto Sanga;Machida Zelvia;Mito HollyHock;Nagoya Grampus;Sanfrecce Hiroshima;Shimizu S-Pulse;Tokyo Verdy;Urawa Reds;V-Varen Nagasaki;Vissel Kobe;Yokohama F. Marinos
+f|K League 1|south-korea|Daejeon Hana Citizen;FC Anyang;FC Seoul;Gangwon FC;Gimcheon Sangmu FC;Gwangju FC;Incheon United;Jeju SK FC;Jeonbuk;Pohang Steelers;Ulsan HD FC;Bucheon FC 1995
+f|Chinese Super League|china|*
+f|Indian Super League|india|*
+f|A-League|australia|Adelaide United FC;Brisbane Roar FC;Central Coast Mariners FC;Macarthur FC;Melbourne City FC;Melbourne Victory FC;Newcastle Jets FC;Perth Glory FC;Sydney FC;Western Sydney Wanderers FC;Auckland FC@new-zealand;Wellington Phoenix FC@new-zealand
+f|Botola Pro|morocco|*
+f|Ligue 1|algeria|*
+f|Ligue 1|tunisia|*
+f|Premier League|egypt|*
+f|Premiership|south-africa|*
+f|Premier League|ghana|*
+f|NPFL|nigeria|*
+f|League of Ireland|republic-of-ireland|*
+f|Cymru Premier|wales|*
+f|NIFL Premiership|northern-ireland|*

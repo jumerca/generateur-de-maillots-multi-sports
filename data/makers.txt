@@ -1,0 +1,165 @@
+Nike;foot rugby basket;nike,nike-swoosh,nike-just-do-it
+Adidas;foot rugby basket;adidas,adidas-trefoil,adidas-originals,adidas-performance
+Puma;foot rugby basket;puma,puma-se
+Kappa;foot rugby basket;kappa
+Umbro;foot rugby;umbro
+Macron;foot rugby basket;macron!
+Hummel;foot basket;hummel,hummel-international-logo
+Lotto;foot rugby;lotto!,lotto-sport-italia
+Joma;foot basket;joma,joma-sport
+Erreà;foot rugby basket;errea,errea-01
+Castore;foot rugby;castore
+Le Coq Sportif;foot rugby basket;le-coq-sportif,le-coq-sportif-2010-logo,le-coq-sportif-2016,le-coq-sportif-2021-logo
+Canterbury;rugby;canterbury,canterbury-of-new-zealand
+Mizuno;foot rugby;mizuno
+Uhlsport;foot;uhlsport
+Jako;foot basket;jako!
+Erima;foot;erima
+Kelme;foot basket;kelme
+Topper;foot rugby;topper,topper-brazil
+Penalty;foot;penalty!
+Diadora;foot;diadora,diadora-logo
+Admiral;foot;admiral
+Patrick;foot rugby;patrick
+Pony;foot basket;pony
+Champion;basket foot;champion,champion-usa,champion-usa-logo,champion-apparel
+Spalding;basket;spalding,spalding-logo
+Peak;basket;peak-sport,peak!
+Starter;basket;starter
+Reebok;foot rugby basket;reebok,reebok-2019-logo
+Converse;basket;converse,converse-logo,converse-all-star
+Li-Ning;basket;li-ning
+Anta;basket;anta
+Gilbert;rugby;gilbert
+Charly;foot;charly
+Warrior;foot;warrior
+Fila;foot basket;fila
+Ellesse;foot;ellesse
+Kooga;rugby;kooga
+ISC;rugby;isc!
+Majestic Athletic;basket;majestic-athletic,majestic-athletic-logo
+Mitchell & Ness;basket;mitchell-and-ness,mitchell-ness
+Rawlings;basket;rawlings
+Russell Athletic;basket rugby;russell-athletic
+Givova;foot;givova
+Under Armour;foot rugby basket;under-armour
+New Balance;foot rugby basket;new-balance
+Asics;foot rugby;asics
+Jordan;basket foot;jordan,air-jordan,jordan-air,jumpman
+Sergio Tacchini;foot;sergio-tacchini
+Fanatics;basket;fanatics
+AND1;basket;and1,and-1
+K-Swiss;basket;k-swiss
+Wilson;basket;wilson,wilson-sporting-goods
+Molten;basket;molten
+Mikasa;basket;mikasa
+Mitre;foot rugby;mitre
+Avec Sport;foot;avec-sport,avec!
+Craft;foot;craft-sportswear,craft-of-scandinavia,craft!
+Capelli Sport;foot;capelli-sport,capelli
+Decathlon;foot rugby basket;decathlon
+Kipsta;foot rugby;kipsta
+Tarmak;basket;tarmak
+Duarig;foot;duarig
+Hungaria;foot;hungaria
+Eldera;foot rugby;eldera
+Airness;foot;airness
+Nanque;foot;nanque
+Burrda;foot;burrda
+Legea;foot;legea
+Zeus;foot;zeus-sport,zeus!
+Olympikus;foot;olympikus
+Rainha;foot;rainha
+Finta;foot;finta
+Marathon;foot;marathon-sports
+Saller;foot;saller
+Hudson;foot;hudson!
+Vandanel;foot;vandanel
+Bukta;foot;bukta
+Ribero;foot;ribero
+Xara;foot;xara
+Avia;basket;avia!
+Lacoste;foot basket;lacoste
+Tommy Hilfiger;foot;tommy-hilfiger
+Ralph Lauren;foot;ralph-lauren,polo-ralph-lauren
+Emporio Armani EA7;foot basket;ea7,emporio-armani,armani
+Off-White;foot;off-white
+Superdry;foot;superdry
+Oakley;foot;oakley
+O'Neills;rugby foot;o-neills,oneills
+BLK;rugby;blk-sport
+X-Blades;rugby;x-blades,xblades
+Classic Sportswear;rugby;classic-sportswear
+Force XV;rugby;force-xv
+Samurai;rugby;samurai-sportswear
+Akuma;rugby;akuma
+Oxen;rugby;oxen
+Dynasty;rugby;dynasty-sport
+Paladin;rugby;paladin-sports
+Steeden;rugby;steeden
+Bike;rugby;bike-athletic
+Halbro;rugby;halbro
+Cotton Traders;rugby;cotton-traders
+Rhino;rugby;rhino-rugby
+Kukri;rugby;kukri
+Surridge;rugby;surridge
+VX3;rugby;vx3
+Rossignol;rugby;rossignol
+Quiksilver;rugby;quiksilver
+Salming;foot;salming
+Stanno;foot;stanno
+Reusch;foot;reusch
+Select;foot basket;select-sport,select!
+Derbystar;foot;derbystar
+Sondico;foot;sondico
+Lonsdale;foot;lonsdale
+Slazenger;foot rugby;slazenger
+Dunlop;foot;dunlop-sport,dunlop
+Head;foot;head
+Donnay;foot;donnay
+Ennerre;foot;ennerre
+NR;foot;nr!
+Robe di Kappa;foot;robe-di-kappa
+Uribarri;foot;uribarri
+Meyba;foot;meyba
+Austral;foot;austral!
+Luanvi;foot;luanvi
+Rasán;foot;rasan
+Astore;foot;astore
+Le Tigre;basket;le-tigre
+Voit;foot;voit
+Atletica;foot;atletica
+Garcis;foot;garcis
+Pirma;foot;pirma
+Keuka;foot;keuka
+Lanix;foot;lanix
+Skechers;foot basket;skechers
+361°;basket;361-degrees,361
+Xtep;basket foot;xtep
+Qiaodan;basket;qiaodan
+Rigorer;basket;rigorer
+Ektio;basket;ektio
+Big Baller Brand;basket;big-baller-brand
+Vans;basket;vans
+Gatorade;basket;gatorade
+Acerbis;foot;acerbis
+Royal;foot;royal-sport
+Sportika;foot;sportika
+Mass;foot;mass-sport
+Bemiser;foot;bemiser
+Hoops;basket;hoops!
+Nabaiji;foot;nabaiji
+Sand-Knit;basket;sand-knit
+MacGregor;basket;macgregor
+Medalist;basket;medalist
+Nutmeg;basket;nutmeg
+Apex One;basket;apex-one
+Logo Athletic;basket;logo-athletic
+Salvarani;foot;salvarani
+Tempo;foot;tempo!
+Umbro Pro Training;foot;umbro-pro-training
+Vestiaire (sans marque);foot;vestiaire
+Cabrini;foot;
+Enkay;foot;
+Lowfields;foot;
+Mills;foot;
